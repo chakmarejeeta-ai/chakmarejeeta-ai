@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Rejeeta 👋
 
-<!--
-**chakmarejeeta-ai/chakmarejeeta-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Investment Science and Financial Analytics student at The Hong Kong Polytechnic University with interests in quantitative analytics, algorithmic trading, and data-driven financial modeling.
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python
+* SQL
+* R
+* C/C++
+* pandas, NumPy, Matplotlib
+* Statistical Analysis
+* Backtesting
+
+## Current Focus
+
+* Algorithmic trading strategies
+* Predictive analytics
+* Financial data analysis
+* Quantitative modeling
+
+## Featured Projects
+
+* Football Betting Analytics
+* Algorithmic Crypto Trading Strategy
+* E-commerce SQL Database System
+
